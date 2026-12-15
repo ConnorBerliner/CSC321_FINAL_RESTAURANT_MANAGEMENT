@@ -17,6 +17,7 @@ Setup:
         python3 manage.py runserver
         ```
 
+    Frontend:
         In a new terminal run the following code in the directory ./frontend
 
         ```
