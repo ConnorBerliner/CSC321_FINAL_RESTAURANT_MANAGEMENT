@@ -81,3 +81,5 @@ User Roles:
 -Host: Floor, Reservations, Menu, Schedule
 
 -Kitchen: Kitchen, Waste Log, Inventory, Recipes, Schedule
+
+All users log in through the same generated password during manage.py seed. Usernames are the same as the user roles: 'manager', 'server', 'host', 'kitchen'.
